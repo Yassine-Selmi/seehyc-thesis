@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+type: software
+title: "Hydrogen corridors from Southeast Europe to Germany: model extensions, input data and evaluation scripts"
+abstract: "Extensions of the open-source energy system model PyPSA-Earth 0.9.0, input data and evaluation scripts of the bachelor thesis 'Hydrogen Corridors from Southeast Europe to Germany: Infrastructure Pathways, Costs and Implications for European Energy Import Dependence' (OTH Regensburg, HySEE work package 2)."
+authors:
+  - family-names: "Selmi"
+    given-names: "Mohamed Yassine"
+    affiliation: "OTH Regensburg"
+repository-code: "https://github.com/Yassine-Selmi/seehyc-thesis"
+license: AGPL-3.0-or-later
+keywords:
+  - hydrogen
+  - PyPSA-Earth
+  - energy system modelling
+  - Southeast Europe
