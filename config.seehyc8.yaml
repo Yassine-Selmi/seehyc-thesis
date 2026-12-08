@@ -1,0 +1,82 @@
+# SEEHyC corridor model, final setup - Bachelor thesis HySEE WP2
+# Overrides config.default.yaml (PyPSA-Earth 0.9.0). Only the lines below change.
+# Changes against config.seehyc.yaml (agreed with the supervisor on 03.11.2026):
+#   - Austria added (needed for the second corridor BG-RO-HU-AT-DE)
+#   - Bulgaria and Romania with several model regions, all other countries one node
+#   - green hydrogen: electrolysis only, matched hourly with renewable electricity per country
+#   - national 2030 capacity targets as upper limits (CCL)
+
+# 1) Countries: SEEHyC corridor plus Austria
+countries: ["GR", "BG", "RO", "HU", "SK", "CZ", "AT", "DE"]
+
+# 2) Separate folder for this setup, so the earlier 7-country results stay untouched
+run:
+  name: "seehyc8"
+  sector_name: "seehyc8"
+
+# 3) Spatial and temporal resolution
+scenario:
+  clusters: [25]                 # BG 3, RO 4; all other main grids 1 (+ one-bus DC/offshore subnetworks: DE 8, GR 3, AT 1)
+  opts: [Co2L0.45-CCL-3h]        # CO2 cap 0.45 x co2.base; CCL = national capacity limits
+  sopts: ["6h"]                  # 6h for test runs, 3h for the final results
+clustering:
+  alternative_clustering: false  # k-means clustering, so countries can have several regions
+  focus_weights:                 # share of the 25 clusters per country (incl. one-bus subnetworks)
+    DE: 0.36                     # 9 of 25 (main grid 1 + 8 offshore/DC buses)
+    GR: 0.16                     # 4 of 25 (main grid 1 + 3 island/DC buses)
+    AT: 0.08                     # 2 of 25 (main grid 1 + 1 single bus)
+    BG: 0.12                     # 3 of 25
+    RO: 0.16                     # 4 of 25
+    CZ: 0.04                     # 1 of 25
+    HU: 0.04                     # 1 of 25
+    SK: 0.039999                 # 1 of 25 (slightly below, so the sum stays <= 1)
+build_shape_options:
+  gadm_layer_id: 0
+
+# 4) Cost of capital as in HySEE WP1 (WACC 7 %)
+costs:
+  discountrate: [0.07]
+
+# 5) Hydrogen: green only (electrolysis), network along the European gas grid
+sector:
+  co2_sequestration_cost: 130    # EUR/tCO2, as in HySEE WP1 (Ariadne 2021)
+  gas:
+    network_data: IGGIELGN
+  hydrogen:
+    network: true
+    network_routes: gas
+    gas_network_repurposing: true
+    production_technologies:     # no SMR / SMR CC: hydrogen only from electrolysis
+    - H2 Electrolysis
+
+# 6) Renewable hydrogen rule (as in HySEE WP1): electrolysis matched hourly with
+#    renewable generation; spatial_matching = per country (bidding zone)
+policy_config:
+  hydrogen:
+    temporal_matching: "hour"
+    spatial_matching: true
+    temporal_matching_carriers: [csp, solar, onwind, offwind-ac, offwind-dc, ror, hydro, solar H2, onwind H2]
+
+# 7) National 2030 capacity targets as upper limits (opts wildcard "CCL")
+electricity:
+  agg_p_nom_limits:
+    file: data/seehyc/agg_p_nom_minmax_2030.csv
+    include_existing: false      # limits apply to the total installed capacity
+
+# 8) Solver: Gurobi with an academic WLS licence (barrier method, no crossover)
+solving:
+  solver:
+    name: gurobi
+    options: gurobi-default
+  solver_options:
+    gurobi-default:
+      threads: 8
+
+# 9) Weather data already downloaded; do not fetch it again
+enable:
+  retrieve_cutout: false
+
+# 10) Reference for the CO2 cap: fossil CO2 of the eight countries in 1990
+#     (EDGAR 2025, Crippa et al. 2025, doi:10.2760/9816914) -> recompute with Austria
+co2:
+  base: 1.7184e+9                # fossil CO2 1990 of the eight countries [t], EDGAR 2025 -> cap 2030 = 773 Mt

@@ -1,0 +1,153 @@
+COUNTRY_CODE,TARGET_YEAR,FUEL_CATEGORY,METRIC,VALUE,SOURCE_ID,NUMBER_OF_UPDATES,COLLECTION_YEAR,model_country,sheet,SOURCE_NAME,PUBLISHER,SOURCE_TYPE,ANNOUNCEMENT_DATE,LINK,SOURCE_SUMMARY,NOTES,INCLUDE_IN_TOOL,country_code,country_name,ember_region,target_year,unit,res_capacity_target,res_share_target,Hydro,Solar,Wind,Offshore Wind,Onshore Wind,Bioenergy,Other Renewables,Renewables
+CZE,2030,Solar,capacity_total_gw,10.1,127,1,2023,CZ,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+CZE,2030,Wind,capacity_total_gw,1.5,127,1,2023,CZ,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+CZE,2030,Solar,capacity_total_gw,10.1,229,2,2026,CZ,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+CZE,2030,Wind,capacity_total_gw,1.5,229,2,2026,CZ,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+CZE,2030,Solar,generation_twh,9.91,229,2,2026,CZ,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+CZE,2030,Wind,generation_twh,3.93,229,2,2026,CZ,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+AUT,2030,Solar,generation_twh,19,131,1,2023,AT,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+AUT,2030,Wind,generation_twh,19,131,1,2023,AT,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+AUT,2030,Solar,share_of_generation_pct,19.39,131,1,2023,AT,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+AUT,2030,Wind,share_of_generation_pct,19.39,131,1,2023,AT,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+AUT,2030,Solar,capacity_total_gw,12.5,125,1,2023,AT,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+AUT,2030,Wind,capacity_total_gw,7.3,125,1,2023,AT,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+AUT,2030,Solar,generation_twh,19,193,2,2024,AT,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+AUT,2030,Wind,generation_twh,19,193,2,2024,AT,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+AUT,2030,Solar,share_of_generation_pct,19.6,193,2,2024,AT,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+AUT,2030,Wind,share_of_generation_pct,19.6,193,2,2024,AT,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+AUT,2030,Solar,generation_twh,19,222,3,2024,AT,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+AUT,2030,Wind,generation_twh,19,222,3,2024,AT,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+AUT,2030,Solar,share_of_generation_pct,19.6,222,3,2024,AT,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+AUT,2030,Wind,share_of_generation_pct,19.6,222,3,2024,AT,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+HUN,2030,Solar,generation_twh,13.201,79,1,2023,HU,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+HUN,2030,Wind,generation_twh,2.43,79,1,2023,HU,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+HUN,2040,Solar,generation_twh,16.43,79,1,2023,HU,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+HUN,2040,Wind,generation_twh,4.5,79,1,2023,HU,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+HUN,2030,Solar,share_of_generation_pct,24.29691526,79,1,2023,HU,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+HUN,2030,Wind,share_of_generation_pct,4.472502393,79,1,2023,HU,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+HUN,2040,Solar,share_of_generation_pct,27.12,79,1,2023,HU,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+HUN,2040,Wind,share_of_generation_pct,7.43,79,1,2023,HU,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+HUN,2030,Solar,capacity_total_gw,12,79,1,2023,HU,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+HUN,2030,Wind,capacity_total_gw,1.1,79,1,2023,HU,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+HUN,2040,Solar,capacity_total_gw,14.935,79,1,2023,HU,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+HUN,2040,Wind,capacity_total_gw,2,79,1,2023,HU,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+HUN,2030,Wind,capacity_total_gw,1.1,205,2,2024,HU,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+HUN,2030,Solar,capacity_total_gw,12,205,2,2024,HU,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+HUN,2030,Wind,generation_twh,2.43,205,2,2024,HU,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+HUN,2030,Solar,generation_twh,13.2,205,2,2024,HU,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+HUN,2030,Wind,share_of_generation_pct,5.65,205,2,2024,HU,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+HUN,2030,Solar,share_of_generation_pct,30.7,205,2,2024,HU,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+SVK,2030,Solar,generation_twh,1.47,73,1,2023,SK,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+SVK,2030,Wind,generation_twh,1.5,73,1,2023,SK,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+SVK,2030,Solar,capacity_total_gw,1.4,73,1,2023,SK,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+SVK,2030,Wind,capacity_total_gw,0.75,73,1,2023,SK,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+GRC,2030,Onshore Wind,generation_twh,19,129,1,2023,GR,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+GRC,2030,Offshore Wind,generation_twh,6,129,1,2023,GR,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+GRC,2030,Solar,generation_twh,19,129,1,2023,GR,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+GRC,2030,Onshore Wind,capacity_total_gw,8,129,1,2023,GR,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+GRC,2030,Offshore Wind,capacity_total_gw,2,129,1,2023,GR,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+GRC,2030,Solar,capacity_total_gw,13,129,1,2023,GR,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+GRC,2030,Onshore Wind,share_of_generation_pct,29.23,129,1,2023,GR,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+GRC,2030,Offshore Wind,share_of_generation_pct,9.23,129,1,2023,GR,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+GRC,2030,Solar,share_of_generation_pct,29.23,129,1,2023,GR,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+GRC,2030,Onshore Wind,capacity_total_gw,8.9,245,2,2026,GR,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+GRC,2030,Offshore Wind,capacity_total_gw,1.9,245,2,2026,GR,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+GRC,2030,Solar,capacity_total_gw,13.5,245,2,2026,GR,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+GRC,2030,Onshore Wind,generation_twh,21.1,245,2,2026,GR,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+GRC,2030,Offshore Wind,generation_twh,0.6,245,2,2026,GR,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+GRC,2030,Solar,generation_twh,20.9,245,2,2026,GR,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+ROU,2030,Solar,generation_twh,10.9,132,1,2023,RO,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+ROU,2030,Wind,generation_twh,17.4,132,1,2023,RO,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+ROU,2030,Solar,share_of_generation_pct,13.39,132,1,2023,RO,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+ROU,2030,Wind,share_of_generation_pct,21.38,132,1,2023,RO,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+ROU,2030,Solar,capacity_total_gw,8.3,132,1,2023,RO,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+ROU,2030,Wind,capacity_total_gw,7.6,132,1,2023,RO,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+ROU,2030,Solar,capacity_total_gw,8.2,204,2,2024,RO,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+ROU,2030,Wind,capacity_total_gw,7.3,204,2,2024,RO,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+ROU,2030,Solar,generation_twh,10.8,204,2,2024,RO,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+ROU,2030,Wind,generation_twh,16.6,204,2,2024,RO,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+ROU,2030,Solar,share_of_generation_pct,13.47,204,2,2024,RO,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+ROU,2030,Wind,share_of_generation_pct,20.7,204,2,2024,RO,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+BGR,2030,Solar,capacity_total_gw,8.2,106,1,2023,BG,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+BGR,2030,Wind,capacity_total_gw,2.7,106,1,2023,BG,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+BGR,2030,Wind,capacity_total_gw,2.6,155,2,2024,BG,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+BGR,2030,Solar,capacity_total_gw,5.5,155,2,2024,BG,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+BGR,2030,Onshore Wind,capacity_total_gw,1.99,228,3,2026,BG,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+BGR,2030,Solar,capacity_total_gw,6.75,228,3,2026,BG,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+BGR,2030,Offshore Wind,capacity_total_gw,0.5,228,3,2026,BG,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+DEU,2030,Onshore Wind,capacity_total_gw,115,18,1,2023,DE,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+DEU,2030,Offshore Wind,capacity_total_gw,30.5,18,1,2023,DE,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+DEU,2030,Solar,capacity_total_gw,215,18,1,2023,DE,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+DEU,2040,Onshore Wind,capacity_total_gw,160,104,1,2023,DE,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+DEU,2040,Offshore Wind,capacity_total_gw,70,104,1,2023,DE,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+DEU,2040,Solar,capacity_total_gw,400,104,1,2023,DE,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+DEU,2045,Onshore Wind,capacity_total_gw,160,104,1,2023,DE,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+DEU,2045,Offshore Wind,capacity_total_gw,70,104,1,2023,DE,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+DEU,2045,Solar,capacity_total_gw,428.2,104,1,2023,DE,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+DEU,2030,Solar,capacity_total_gw,215,194,2,2024,DE,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+DEU,2030,Onshore Wind,capacity_total_gw,115,194,2,2024,DE,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+DEU,2030,Offshore Wind,capacity_total_gw,30,194,2,2024,DE,raw_data_long,,,,,,,,,,,,,,,,,,,,,,,
+CZE,,,,,110,,,CZ,sources,National Energy and Climate Plan of the Czech Republic,Ministry of Industry and Trade,National strategy or plans (approved),2019-11-01,https://energy.ec.europa.eu/system/files/2020-03/cs_final_necp_main_en_0.pdf,"Czechia has not submitted an updated Draft NECP in 2023. Thus, its target numbers reference the 2019 Final NECP Submission as no new sources have been provided. According to the approved State Energy Policy, renewable sources should account for 18–25 % of gross electricity production by 2040. Czechia’s current energy mix relies heavily on lignite, followed by nuclear as the 2 largest components in its electricity generation. The document shows that coal is expected to only contain 11-21% of electricity generation in 2040. Since this is a large drop from the 50% coverage reported in 2016, significant policy measures and a robust coal phase-out agenda must be followed for the renewable targets to be met. Moreover, the Czech Republic intends to continue and increase its share of nuclear in electricity production as a clean energy source in support of meeting its targets.
+","Data taken from Europe team's NECP tracking sheet
+ https://docs.google.com/spreadsheets/d/1hCR5k1QoOscoVvA0x5kV6vL_L44Fpoln6Ze1oGDE5Es/edit#gid=195303560 
+
+NECP: p. 34 Table 18: Expected installed capacity (electric), p. 344 Table 168: Gross electricity production by fuels 
+
+Values for biomass, biogas, waste, solar and wind are calculated from TJ values from the table (p.32)",False,,,,,,,,,,,,,,,
+GRC,,,,,111,,,GR,sources,Greece National Energy and Climate Plan,Ministry of the Environment and Energy,National strategy or plans (approved),2019-12-01,https://energy.ec.europa.eu/system/files/2020-03/el_final_necp_main_en_0.pdf,"Greece has not submitted an updated Draft NECP in 2023. Thus, its target numbers reference the 2019 Final NECP Submission as no new sources have been provided. A key objective in the new revised government strategy for the NECP indicates a complete end to the use of lignite for power generation in Greece by 2028 and a shutdown of all lignite-fired power plants in operation by the end of 2023. The share of generation of renewables in the electricity sector of Greece is already at approximately 44% and aims for renewable power generation to exceed 65% by 2030 by endorsing its high potential for wind and photovoltaic plants. To achieve these targets, the Greek government is exploring a new electricity market model, which aims to simplify and speed up the licensing procedures. Considering the geographical nature of Greece and its coverage of islands, additional measures include energy isolation of its islands by 2029 through leveraging hybrid renewable energy power generation systems. It is noted that the Final NECP submitted in 2019 is more ambitious than its initial version, as it has raised the share of each renewable technology in electricity generation, and reduced the share of lignite to 0. ","Data taken from Europe team's first version of the NECP tracking sheet
+
+https://docs.google.com/spreadsheets/d/1hCR5k1QoOscoVvA0x5kV6vL_L44Fpoln6Ze1oGDE5Es/edit#gid=1083019848
+
+
+NECP document p. 276
+",False,,,,,,,,,,,,,,,
+GRC,,,,,129,,,GR,sources,NATIONAL ENERGY AND CLIMATE PLAN,Hellenic Republic Ministry of Environment and Energy,National strategy or plans (approved),2023-11-06,https://commission.europa.eu/system/files/2023-11/GREECE%20-%20DRAFT%20UPDATED%20NECP%202021-2030%20EN.pdf,"Greece submitted its updated NECP in November 2023. A key objective of the NECP is for Greece to follow a complete end to the use of lignite for power generation by 2028 and a shutdown of all lignite-fired power plants in operation by the end of 2023. The share of generation for renewables in Greece’s electricity sector is already at approximately 44%, with further plans to galvanise the country’s high potential for wind and photovoltaic plants. To achieve these targets, the Government of Greece is exploring a new electricity market model that is aimed to simplify and speeding up licensing procedures to foster faster renewable deployments. In consideration of the geographical characteristics of Greece and its coverage of islands, additional measures include energy isolation of islands by 2029 through leveraging hybrid renewable energy power generation systems. It is noted that the updated NECP is more ambitious than the previous version, as it has raised the share of generation for each renewable technology, and fully eliminates the share of lignite.","p. 302 Table 45 for capacity, p. 301 Table 44
+
+page 8: ""The total capacity of battery storage systems is expected to reach a maximum of 3.1 GW by 2030.""
+
+Table, page 7 ""The total power of pumped storage systems is expected to reach 2.2 GW by 2030""",False,,,,,,,,,,,,,,,
+ROU,,,,,132,,,RO,sources,INTEGRATED NATIONAL ENERGY AND CLIMATE PLAN OF ROMANIA 2021-2030 Update,Ministry of Energy,National strategy or plans (approved),2023-11-03,https://commission.europa.eu/system/files/2023-11/ROMANIA%20-%20DRAFT%20UPDATED%20NECP%202021-2030.pdf,"The updated NECP provides explicit capacity and generation targets for Romania, with fuel breakdowns for each technology. It is indicated that electrification of various sectors will be increased in the upcoming years. The share of renewables in the electricity sector will also increase to 55.8% in 2030. Wind and solar capacities for electricity generation will be highlighted, and will replace the use of biomass, especially in rural areas of the country. Furthermore, Romania sets an emissions reduction target of 78% by 2030.","2023 NECP Figure 113, p.184 for generation, 2023 NECP Figure 24, p.47 for capacity ",False,,,,,,,,,,,,,,,
+DEU,,,,,92,,,DE,sources,Ausbau erneuerbarer Energien massiv beschleunigen,German Federal Government,Official projections,2023-03-01,https://www.bundesregierung.de/breg-de/schwerpunkte/klimaschutz/novelle-eeg-gesetz-2023-2023972,"The German Federal government published an explainer of the new EEG 2023, as the new law came into force on January 2023. In this document, the German government reiterates its ambition to produce at least 600TWh of renewables by 2030 and provides a projection for total electricity production in 2030 (800TWh). ","""Um das neue Ausbauziel für Wind- und Solarstrom zu erreichen, werden die Ausschreibungsmengen für die Zeit bis 2028/29 deutlich erhöht. Bis 2030 sollen mindestens 80 Prozent des Stromverbrauchs in Deutschland aus erneuerbaren Energien stammen. Das bedeutet fast eine Verdoppelung des Anteils am Gesamtstromverbrauch. Denn bis zum Ende dieses Jahrzehnts wird die Stromproduktion von 600 Terawattstunden auf 800 Terawattstunden steigen – für mehr elektrifizierte Industrieprozesse, Wärme und Elektromobilität.""
+
+Share of generation is 600 TWh of renewable generation divided by the 800 TWh total.",False,,,,,,,,,,,,,,,
+AUT,,,,,125,,,AT,sources,Ember's analysis of EU NECPs,Ember,Third-party studies,2022-12-30,,"Austria does not have capacity target. Therefore, we take Ember's estimation for Austria's wind and solar capacity in 2030 based on their NECP. We assume no growth in hydro and bioenergy. ",,False,,,,,,,,,,,,,,,
+HUN,,,,,79,,,HU,sources,National Energy and Climate Plan,Government of Hungary Ministry of Energy,Undergoing legislative process,2023-09-04,https://commission.europa.eu/publications/hungary-draft-updated-necp-2021-2030_en,"Under the EU Regulation on the governance of energy union and climate action (EU 2018/21999), adopted in 2019 as part of the Clean Energy for All Europeans Package, all EU countries must submit 10-year national energy and climate plans (NECPs) to outline how they intend to meet the EU energy and climate targets for 2030. In line with Article 14 of the Governance Regulation, EU member countries were required to submit their draft updated NECPS to the EU Commission. Hungary has recently updated its draft NECP in September 2023.
+
+The Ministry of Innovation and Technology has submitted an updated NECP, which provides a sectoral breakdown of each renewable technology, including electricity. The energy and climate strategy entails maintaining nuclear capacity while increasing renewables in electricity generation, mainly through PV panel capacity installations. Hungary’s generation from solar has grown in recent years due to declining costs and aid, and both WEM and WAM modelling scenarios show an increase continuation for solar in 2030. It should be noted that while there are ambitions to augment solar power generation capacity, the report notes that Hungary will continue relying on gas-fired plants until innovative solutions on weather-dependent renewables can be sustained for storage. The WAM Scenario’s projections are used in the research. ","Data taken from Europe team's NECP tracking sheet
+ https://docs.google.com/spreadsheets/d/1hCR5k1QoOscoVvA0x5kV6vL_L44Fpoln6Ze1oGDE5Es/edit#gid=195303560
+
+
+Generation data: NECP Annex 2-3 WAM Scenario file, also saved in Dropbox
+
+Capacity data: NECP p.44 Table 1 – Renewable electricity generation capacities by technology (built-in capacity, MW) also Annex 2-3",False,,,,,,,,,,,,,,,
+BGR,,,,,106,,,BG,sources,Strategic Vision for the Development of the Electricity Sector of the Republic of Bulgaria,"Republic of Bulgaria, Ministry of Energy",National strategy or plans (approved),2023-01-23,https://www.me.government.bg/uploads/manager/source/NRRP/%D0%B2%D0%B8%D0%B7%D0%B8%D1%8F_2023-2053_1.pdf,"Long-term capacity scenarios based on current energy policies and regulations are developed by the Ministry of Bulgaria, taking into account Bulgaria's commitment to complete decarbonization by 2050. The main scenario developed by the Bulgarian Ministry of Energy shows a diverse energy mix that is aimed at Bulgaria achieving its decarbonization goals. The scenario focuses on an increase in wind, solar and hydro. The model envisages strong deployments in low-carbon electricity generation, but also an increase in demand due to the expected electrifications of the transport sector and green hydrogen production. Moreover, the model demonstrates that most emissions will be reduced by 2035, driven mainly by the decrease in the use of lignite in power generation, which is to be replaced with new nuclear power generation. Bulgaria's energy mix is currently reliant on lignite production, as such, it is imperative that a successful coal phase-out can be achieved by ensuring the installed capacity for renewables is sufficient to galvanize the transition.
+
+While the report provides installed capacity numbers, no explicit targets are shared for electricity generation.","p. 23, Figure 12: Installed Power Capacities in Bulgaria 2020-2053, TWh
+
+Breakdowns:
+p.22, Figure 10: Development of production capacity of generation capacity from nuclear and hydro in Bulgaria (2020-2053), MW
+
+p.23, Figure 11: Development of production capacity of generation capacity from photovoltaics and wind power in Bulgaria (2020-2053), MW
+
+Ministry announcement of document: https://www.me.government.bg/news/ministerstvoto-na-energetikata-publikuva-strategicheska-viziya-za-ustoichivo-razvitie-na-elektroenergiiniya-sektor-3138.html?p=eyJ0eXBlIjoidGhlbWVuZXdzIn0",True,,,,,,,,,,,,,,,
+GRC,,,,,245,,,GR,sources,NATIONAL ENERGY AND CLIMATE PLAN,Hellenic Republic Ministry of Environment and Energy,National strategy or plans (approved),2025-01-07,https://commission.europa.eu/publications/greece-final-updated-necp-2021-2030-submitted-2025_en,"Greece's final updated NECP submitted in August 2024 was published by the EC in January 2025. The plan confirms that lignite-fired power generation will cease after 31 December 2028, with all remaining lignite units withdrawn on a set timetable. Renewables are projected to reach 43% of gross final energy consumption and 75.7% of gross electricity consumption by 2030, above the EU benchmarks of 42.5% and 69%. Installed capacity is planned to reach 13.5 GW of solar PV, 8.9 GW of onshore wind and 1.9 GW of offshore wind by 2030. To integrate this, the plan projects 4.3 GW of battery storage and 1.9 GW of pumped hydro by 2030. That is more battery capacity than the 2023 draft (3.1 GW), but slightly less pumped hydro (2.2 GW). Given Greece's many islands, the plan also aims to connect the non-interconnected islands to the mainland grid by 2030. Licensing reform and less red tape are named as key measures to speed up renewable deployment.","Renewables share Table HS-2, p. 34;
+Solar and wind Table EE-3, p.40;
+Storage Table HS-4, p.41;
+",True,,,,,,,,,,,,,,,
+DEU,,,,,18,,,DE,sources,The Easter Package,the Federal Ministry for Economic Affairs and Climate Action,Written into law,2022-04-01,https://www.bmwk.de/Redaktion/EN/Downloads/Energy/0406_ueberblickspapier_osterpaket_en.pdf?__blob=publicationFile&v=5,"In response to the energy crisis spurred by the Russian Invasion of Ukraine, the German Ministry legislated a package of policy reforms to accerelate growth of renewables. In the package, the Renewable Energy Sources Act (EEG) raised renewable target to 80% of electricity consumption (600TWh) by 2030, and 100% by 2035. The law raised onshore wind capacity target to 115GW and solar to 215GW. The Offshore Wind Energy Act raised offshore wind target to 30GW by 2030 and 40GW by 2035.
+
+Power demand in 2030 is back-calculated with the renewables share (80%, 600TWh).","The share of generation is based on demand, not production",True,,,,,,,,,,,,,,,
+,,,,,,,,AT,capacity_target_wide,,,,,,,,,AUT,Austria,Europe,2030,Capacity (GW),35.7,93.9,14.97,12.5,7.3,,,0.93,,
+,,,,,,,,BG,capacity_target_wide,,,,,,,,,BGR,Bulgaria,Europe,2030,Capacity (GW),14.82,0.4887443722,2.57,6.75,2.6,0.5,1.99,0.41,,
+,,,,,,,,CZ,capacity_target_wide,,,,,,,,,CZE,Czechia,Europe,2030,Capacity (GW),13.76,,1.12,10.1,1.5,,,1.04,,
+,,,,,,,,DE,capacity_target_wide,,,,,,,,,DEU,Germany,Europe,2030,Capacity (GW),360,75,,215,,30,115,,,
+,,,,,,,,GR,capacity_target_wide,,,,,,,,,GRC,Greece,Europe,2030,Capacity (GW),33.73,81.54,3.1,13.5,,1.9,8.9,,0.1,
+,,,,,,,,HU,capacity_target_wide,,,,,,,,,HUN,Hungary,Europe,2030,Capacity (GW),14.6,42.31,0.1,12,1.1,,,0.3,0.1,
+,,,,,,,,RO,capacity_target_wide,,,,,,,,,ROU,Romania,Europe,2030,Capacity (GW),24.7,56.61,6.9,8.2,7.3,,,0.3,,
+,,,,,,,,SK,capacity_target_wide,,,,,,,,,SVK,Slovakia,Europe,2030,Capacity (GW),4.308999999999999,,1.755,1.4,0.75,,,0.4,0.004,
+,,,,,,,,AT,share_target_wide,,,,,,,,,AUT,Austria,Europe,2030,Percentage (%),35.7,93.9,48.5,19.6,19.6,,,6.2,,
+,,,,,,,,BG,share_target_wide,,,,,,,,,BGR,Bulgaria,Europe,2030,Percentage (%),14.82,0.4887443722,,,,,,,,0.4887443722
+,,,,,,,,DE,share_target_wide,,,,,,,,,DEU,Germany,Europe,2030,Percentage (%),360,75,,,,,,,,75
+,,,,,,,,GR,share_target_wide,,,,,,,,,GRC,Greece,Europe,2030,Percentage (%),33.73,81.54,10.77,29.23,,9.23,29.23,,3.08,
+,,,,,,,,HU,share_target_wide,,,,,,,,,HUN,Hungary,Europe,2030,Percentage (%),14.6,42.31,0.56,30.7,5.65,,,4.98,0,0.42
+,,,,,,,,RO,share_target_wide,,,,,,,,,ROU,Romania,Europe,2030,Percentage (%),24.7,56.61,20.32,13.47,20.7,,,2.12,,

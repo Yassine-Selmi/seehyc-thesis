@@ -1,0 +1,17 @@
+point,country,lat,lon,new_share,length_km,length_basis,new_share_basis
+Megara,GR,37.996,23.344,1.0,442.3,"GR 570 km (published), split by straight-line share",published (SEEHyC project description)
+Nea Messimvria,GR,40.7,22.87,1.0,127.7,"GR 570 km (published), split by straight-line share",published (SEEHyC project description)
+IP Kulata/Promachonas,GR,41.395,23.362,1.0,18.7,"BG phase 1, 250 km (published), split by straight-line share",published: new DN 1000
+Petrich,BG,41.398,23.207,1.0,139.6,"BG phase 1, 250 km (published), split by straight-line share",published: new DN 1000
+Dupnitsa,BG,42.265,23.118,1.0,91.7,"BG phase 1, 250 km (published), split by straight-line share",published: new DN 1000
+Novi Iskar,BG,42.81,23.35,1.0,330.0,"BG phase 2, 330 km (published)",published: new DN 1000
+IP Ruse/Giurgiu,BG,43.87,25.97,1.0,580.0,RO 580 km (published),published: new DN 800
+IP Nadlac/Csanadpalota,RO,46.2,20.74,1.0,279.9,"HU 399 km (published), split by straight-line share",published: new DN 800
+Vecses,HU,47.406,19.265,1.0,119.1,"HU 399 km (published), split by straight-line share",published: new DN 800
+IP Balassagyarmat,HU,48.075,19.297,1.0,20.2,"SK 243 km (published), split by straight-line share",published: new DN 800 to Veľké Zlievce (Eustream)
+Velke Zlievce,SK,48.195,19.454,0.0,188.7,"SK 243 km (published), split by straight-line share",published: repurposed DN 1200
+Plavecky Peter,SK,48.525,17.265,0.0,34.1,"SK 243 km (published), split by straight-line share",published: repurposed DN 900
+IP Lanzhot,SK,48.715,16.975,0.0,400.0,CZ approx. 400 km (published),published: repurposed (NET4GAS)
+IP Waidhaus,CZ,49.642,12.497,0.0,30.8,"straight line × 1.25 (DE, not published)",published: repurposed MEGAL
+Rothenstadt,DE,49.64,12.155,1.0,99.1,"straight line × 1.25 (DE, not published)",published: new DN 1000 (Rothenstadt – Forchheim)
+Forchheim,DE,49.72,11.06,,,,

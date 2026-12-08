@@ -1,0 +1,8 @@
+country,operator,route,length_km,length_basis,dn_mm,type,new_share,new_share_basis,capacity_gwh_d,capacity_basis,compressor_mw,commissioning_year
+GR,DESFA,south Greece - IP Kulata/Promachonas,570,published,900,new,1.00,published,80,published,60,2032
+BG,Bulgartransgaz,IP Kulata - Sofia - IP Ruse/Giurgiu,580,published (250 + 330),1000,new,1.00,published,,not published,,2032
+RO,Transgaz,IP Ruse/Giurgiu - IP Nadlac/Csanadpalota,580,published,800,new,1.00,published,100,published (technical maximum),,2032
+HU,FGSZ,IP Csanadpalota - Vecses - IP Balassagyarmat,399,published,800,new,1.00,published,100,published (technical maximum),32,2032
+SK,Eustream,IP Balassagyarmat - Velke Zlievce - Plavecky Peter - IP Lanzhot,243,published,800/1200/900,mixed,0.08,estimated (straight-line share of the new DN 800 section),144,published,0,2032
+CZ,NET4GAS,IP Lanzhot - IP Waidhaus,400,published (approx.),1000,repurposed,0.00,published,144,published,0,2032
+DE,OGE / naTran,IP Waidhaus - Rothenstadt - Forchheim,,not published,1000,mixed,0.76,estimated (Rothenstadt-Forchheim new; Waidhaus-Rothenstadt repurposed MEGAL),144,published (Rothenstadt-Forchheim),,2032

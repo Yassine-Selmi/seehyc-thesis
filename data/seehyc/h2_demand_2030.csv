@@ -1,0 +1,14 @@
+# Hydrogen demand 2030 per country [GWh/a]
+# Source: ENTSOG, TYNDP 2024 Hydrogen Infrastructure Gaps Identification report,
+# Table 8: H2 demand 2030, PCI/PMI infrastructure level, reference weather year
+# https://tyndp2024.entsog.eu/h2igi-report/assessment-for-2030/
+# Austria: same table (draft report PDF, entsog.eu)
+country,h2_demand_2030_GWh
+GR,6482
+BG,3768
+RO,12359
+HU,9312
+SK,2767
+CZ,6849
+AT,10901
+DE,154829

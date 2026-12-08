@@ -1,0 +1,15 @@
+point,country,lat,lon,new_share,length_km,length_basis,new_share_basis
+Dobrich (NE Bulgaria),BG,43.57,27.83,1.0,191.4,estimated: straight line x 1.25,assumption: new hydrogen pipeline (no repurposable line on this section)
+IP Ruse/Giurgiu,BG,43.87,25.97,1.0,37.5,estimated: straight line x 1.25,assumption: new hydrogen pipeline (no repurposable line on this section)
+Podisor (BRUA start),RO,44.14,25.96,1.0,119.2,"published BRUA Romania 479 km (Podisor-Horia), split by straight-line share",assumption: new H2 line parallel to BRUA (BRUA needed for gas)
+Corbu,RO,44.34,24.43,1.0,77.2,"published BRUA Romania 479 km (Podisor-Horia), split by straight-line share",assumption: new H2 line parallel to BRUA
+Hurezani,RO,44.8,23.65,1.0,101.5,"published BRUA Romania 479 km (Podisor-Horia), split by straight-line share",assumption: new H2 line parallel to BRUA
+Hateg,RO,45.61,22.95,1.0,110.2,"published BRUA Romania 479 km (Podisor-Horia), split by straight-line share",assumption: new H2 line parallel to BRUA
+Recas,RO,45.8,21.5,1.0,70.9,"published BRUA Romania 479 km (Podisor-Horia), split by straight-line share",assumption: new H2 line parallel to BRUA
+IP Nadlac/Csanadpalota,RO,46.2,20.74,1.0,127.3,estimated: straight line x 1.25,"published: FGSZ HU-RO H2 corridor, new DN 800"
+Varosfold,HU,46.82,19.76,0.5,233.0,estimated: straight line x 1.25,"estimated: half new, half repurposed (no published H2 plan HU-AT)"
+Gyor,HU,47.68,17.64,0.5,43.5,estimated: straight line x 1.25,"estimated: half new, half repurposed (no published H2 plan HU-AT)"
+IP Mosonmagyarovar,HU,47.87,17.27,0.0,71.5,estimated: straight line x 1.25,assumption: repurposed HAG pipeline
+Baumgarten,AT,48.31,16.87,0.0,245.0,published WAG length 245 km,published: H2 Backbone WAG + Penta West (repurposed WAG)
+IP Oberkappel,AT,48.56,13.78,0.5,103.1,estimated: straight line x 1.25,"estimated: HyPipe Bavaria, partly new"
+Burghausen,DE,48.17,12.83,,,,

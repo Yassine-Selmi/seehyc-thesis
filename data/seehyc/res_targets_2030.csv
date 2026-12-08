@@ -1,0 +1,15 @@
+# National 2030 capacity targets for wind and solar [GW]
+# Source: Ember (2026), Global Renewable Power Sector Targets 2030 (2030 Global Renewable Target Tracker),
+# dataset updated 03.11.2026, file targets_download.xlsx, sheet capacity_target_wide; accessed 04.11.2026.
+# Ember collects the targets from the final updated NECPs (2024/25) and national laws (DE: EEG 2023, WindSeeG).
+# wind_total only where Ember gives no onshore/offshore split (landlocked countries and Romania: all onshore).
+# Bulgaria: Ember gives wind 2.6 GW in total but 1.99 onshore + 0.5 offshore; the split is used here.
+country,solar_GW,onwind_GW,offwind_GW,ember_wind_total_GW
+AT,12.5,7.3,0,7.3
+BG,6.75,1.99,0.5,2.6
+CZ,10.1,1.5,0,1.5
+DE,215,115,30,
+GR,13.5,8.9,1.9,
+HU,12,1.1,0,1.1
+RO,8.2,7.3,0,7.3
+SK,1.4,0.75,0,0.75
